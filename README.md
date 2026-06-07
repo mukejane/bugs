@@ -47,6 +47,18 @@ Before opening an issue, please search the [tracker][issues] to avoid
 ## Rewards
 
 We pay $10, $25, or $50 for every accepted bug, depending on its severity.
+
+
+### Severity Criteria
+
+| Severity | Reward | Description |
+|----------|--------|-------------|
+| Low      | $10   | Minor issues: typos, formatting, outdated examples, UI glitches that do not affect functionality |
+| Medium   | $25   | Functional bugs that do not block core use paths; incorrect behavior with a clear workaround |
+| Critical | $50   | Bugs that break core functionality, cause data loss or security concerns, or prevent intended use |
+
+> **Note:** Severity is assessed by maintainers. If you believe your report warrants a higher tier, please explain your reasoning when submitting.
+
 Once a bug is accepted, we attach a reward label to its issue.
 A label means the reporter may claim the bonus.
 To claim, email [bugs@apn.tech](mailto:bugs@apn.tech) with your USDT (ERC-20)
